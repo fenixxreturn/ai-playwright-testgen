@@ -1,0 +1,10 @@
+{
+  "name": "login",
+  "target_url": "https://demo.example.com/login",
+  "steps": [
+    "fill #email with user@example.com",
+    "fill #password with correct-horse",
+    "click button[type=submit]",
+    "expect url contains /dashboard"
+  ]
+}

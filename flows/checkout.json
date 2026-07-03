@@ -1,0 +1,12 @@
+{
+  "name": "checkout",
+  "target_url": "https://demo.example.com/cart",
+  "steps": [
+    "click #proceed-to-checkout",
+    "fill #card-number with 4242424242424242",
+    "fill #card-expiry with 12/30",
+    "fill #card-cvc with 123",
+    "click button[data-testid=pay-now]",
+    "expect url contains /order-confirmed"
+  ]
+}

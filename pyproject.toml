@@ -1,0 +1,15 @@
+[project]
+name = "ai-playwright-testgen"
+version = "0.1.0"
+description = "POC: Claude-driven generation of Playwright TypeScript tests from user-flow specs"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
